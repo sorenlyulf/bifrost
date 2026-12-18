@@ -6,9 +6,6 @@
 
 This MCP was designed to work with Claude Duet. Claude Duet does not have an always-on background daemon that can wake up and control your physical machine on its own. Instead, its cloud infrastructure is separated from your local hardware for security, isolation, and technical reasons. Because of this, Claude Duet requires some kind of bridge and will default to using a Claude Code session, which will use both usage credits and Duet usage. This MCP circumvents this issue, using only Duet's usage while providing a secure bridge to your computer, mainly for pcb work. This should work with other LLMs, but I have not tested it with anything else and may need some changes to work properly.
 
-
-![The Bifrost control panel (bifrost gui)](docs/control-panel.png)
-
 ### Features
 
 - **MCP server** over streamable HTTP (`/mcp`) or stdio.
@@ -96,6 +93,7 @@ The installer does steps 2–5 for you if you used the install.sh script; step 1
 Then in Claude: **Settings → Connectors → Add custom connector →** `https://<machine>.<tailnet>.ts.net/mcp`.
 
 ## Control panel
+![The Bifrost control panel (bifrost gui)](docs/control-panel.png)
 
 Open **Bifrost** from your app menu, or run `bifrost gui`. Settings save a moment after you change them.
 
