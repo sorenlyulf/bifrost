@@ -58,7 +58,7 @@ LibreOffice for PDFs, and the GitHub CLI `gh` (logged in) for the GitHub tools.
 
 ## Setup
 
-The install.sh does steps 2–5 for you. Step 1 (the GitHub OAuth app) must be set up by you.
+install.sh does steps 2–5 for you. Step 1 (the GitHub OAuth app) must be set up by you.
 
 1. **GitHub OAuth app** (GitHub → Settings → Developer settings → OAuth Apps). Its *Authorization callback URL*
    must be the one `bifrost serve` prints, by default `https://<machine>.<tailnet>.ts.net/oauth/github/callback`.
