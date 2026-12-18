@@ -223,3 +223,5 @@ provider; neither can be set or read back by Claude. GitHub tools need `gh auth 
 [KiCadRoutingTools](https://github.com/drandyhaas/KiCadRoutingTools) - I added the KiCadRoutingTools python pipeline for the background autorouter sessions.
 
 [Myself](https://github.com/sorenlyulf)
+
+Claude Duet: Duet tested the application through numerous iterations. I have not tested this application with any other Agent, although it should just work as a custom connector for any other agent.
