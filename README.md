@@ -34,7 +34,7 @@ git clone https://github.com/sorenlyulf/bifrost.git ~/bifrost
 ~/bifrost/contrib/install.sh --shell-rc
 ```
 
-The installer works on Arch (and Arched based distros such as CachyOS and Manjaro), Debian/Ubuntu, Fedora and openSUSE.
+The installer works on Arch (and Arch based distros such as CachyOS and Manjaro), Debian/Ubuntu, Fedora and openSUSE.
 
 install.sh installation steps:
 1. installs the required system packages: Tailscale, KiCad and its libraries, sway, grim, alacritty,
