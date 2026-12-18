@@ -34,8 +34,9 @@ git clone https://github.com/sorenlyulf/bifrost.git ~/bifrost
 ~/bifrost/contrib/install.sh --shell-rc
 ```
 
-The installer works on Arch (and Arched based distros such as CachyOS and Manjaro), Debian/Ubuntu, Fedora and openSUSE. It:
+The installer works on Arch (and Arched based distros such as CachyOS and Manjaro), Debian/Ubuntu, Fedora and openSUSE.
 
+install.sh installation steps:
 1. installs the required system packages: Tailscale, KiCad and its libraries, sway, grim, alacritty,
    firefox, poppler, LibreOffice Writer, the GitHub CLI and a C compiler;
 2. installs Rust through rustup if `rustc` is missing or older than 1.91;
@@ -60,7 +61,7 @@ LibreOffice for PDFs, and the GitHub CLI `gh` (logged in) for the GitHub tools.
 
 ## Setup
 
-The installer does steps 2–5 for you; step 1 (the GitHub OAuth app) must be set up by you.
+The installer does steps 2–5 for you if you used the install.sh script; step 1 (the GitHub OAuth app) must be set up by you.
 
 1. **GitHub OAuth app** (GitHub → Settings → Developer settings → OAuth Apps). Its *Authorization callback URL*
    must be the one `bifrost serve` prints, by default `https://<machine>.<tailnet>.ts.net/oauth/github/callback`.
@@ -71,9 +72,6 @@ The installer does steps 2–5 for you; step 1 (the GitHub OAuth app) must be se
    export BIFROST_GITHUB_CLIENT_ID="<client id>"
    export BIFROST_GITHUB_CLIENT_SECRET="<client secret>"
    ```
-   Every shell runs these lines as they are (fish has `export` too), so `source` it from fish, bash or zsh, or `.` it
-   from sh; nothing parses it. Keep one `export NAME="value"` per line with double quotes, and no `$` or backticks in
-   values.
 3. **Config**: `bifrost init --github-user <your GitHub login>` writes `~/.config/bifrost/config.toml`.
    See `contrib/config.example.toml` for every setting.
 4. **Tailscale operator** (once, so Funnel works without sudo):
@@ -87,9 +85,6 @@ The installer does steps 2–5 for you; step 1 (the GitHub OAuth app) must be se
    ```bash
    source ~/bifrost/contrib/bifrost.bash      # bash or zsh
    ```
-   Both source the same `~/.config/bifrost/mcp-secrets.env` (`BIFROST_SECRETS` points elsewhere). Without the
-   helpers: `source ~/.config/bifrost/mcp-secrets.env; bifrost serve` in any shell.
-
 | Command | Does |
 |---|---|
 | `start-mcp [--desktop]` | serve + Funnel + GitHub sign-in, in the foreground; Ctrl‑C stops it and closes the Funnel |
