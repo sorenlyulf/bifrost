@@ -1,0 +1,66 @@
+[workspace]
+members = [".", "crates/grid_router"]
+resolver = "2"
+
+[package]
+name = "bifrost"
+version = "0.2.0"
+edition = "2021"
+authors = ["Soren Lyulf <sorenlyulf@users.noreply.github.com>"]
+description = "All-in-one remote-access MCP server for Claude: Tailscale Funnel, GitHub OAuth, desktop-commander tools, KiCad routing and a headless agent desktop"
+license = "MIT"
+publish = false
+# examples/ and tests/ at the root are tailscale-rs sources, not part of bifrost.
+
+[[bin]]
+name = "bifrost"
+path = "src/main.rs"
+
+[dependencies]
+grid_router = { path = "crates/grid_router" }
+rmcp = { version = "3.16", features = ["server", "macros", "transport-io", "transport-streamable-http-server"] }
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+futures = "0.3"
+anyhow = "1"
+thiserror = "2"
+axum = { version = "0.8", features = ["form", "query"] }
+tower = "0.5"
+http = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+schemars = "1"
+toml = "0.8"
+clap = { version = "4", features = ["derive", "env"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+dirs = "6"
+rand = "0.8"
+sha2 = "0.10"
+base64 = "0.22"
+url = "2"
+regex = "1"
+ignore = "0.4"
+glob = "0.3"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+parking_lot = "0.12"
+libc = "0.2"
+urlencoding = "2"
+wayland-client = "0.31"
+wayland-protocols-misc = { version = "0.3", features = ["client"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+calamine = "0.40.0"
+umya-spreadsheet = "3.1.1"
+pulldown-cmark = "0.13.6"
+htmd = "0.8.0"
+quick-xml = "0.42"
+eframe = "0.33"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = "thin"

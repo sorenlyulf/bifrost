@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Bifrost
+GenericName=Remote access for Claude
+Comment=Start and stop the Bifrost MCP server and Claude's agent desktop, and edit their settings
+Exec=bifrost gui
+Icon=bifrost
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=MCP;Claude;Tailscale;KiCad;remote;
+StartupWMClass=bifrost

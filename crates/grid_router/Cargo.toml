@@ -1,0 +1,24 @@
+[package]
+name = "grid_router"
+version = "0.24.18"
+edition = "2021"
+description = "Grid A* PCB router kernel (from KiCadRoutingTools). Usable from Rust, or as a Python extension with --features python-ext."
+license = "MIT"
+
+[lib]
+name = "grid_router"
+# rlib: linked into the bifrost MCP server. cdylib: the Python extension module.
+crate-type = ["rlib", "cdylib"]
+
+[features]
+default = []
+# The global mimalloc allocator (only wanted when loaded into Python).
+python = []
+# Build the importable Python extension module (python3 build_router.py --from-source).
+python-ext = ["python", "pyo3/extension-module"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["abi3-py39"] }
+numpy = "0.23"
+rustc-hash = "2.1"
+mimalloc = { version = "0.1", default-features = false }

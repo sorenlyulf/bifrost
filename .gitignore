@@ -1,0 +1,22 @@
+# Build output
+/target
+
+# Real secrets and local config never go in the repo.
+# mcp-secrets.env in the repo root is the placeholder example; keep the real one in ~/.config/bifrost/.
+mcp-secrets.sh
+mcp-secrets.fish
+*.secrets
+*.env.tmp
+config.toml
+oauth.json
+
+# Logs and tool output
+*.log
+copper-out/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
