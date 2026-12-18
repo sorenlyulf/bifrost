@@ -224,4 +224,4 @@ provider; neither can be set or read back by Claude. GitHub tools need `gh auth 
 
 [Myself](https://github.com/sorenlyulf)
 
-Claude Duet: Duet tested the application through numerous iterations. I have not tested this application with any other Agent, although it should just work as a custom connector for any other agent.
+Claude Duet - Duet tested the application through numerous iterations. I have not tested this application with any other Agent, although it should just work as a custom connector for any other agent.
