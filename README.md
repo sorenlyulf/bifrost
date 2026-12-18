@@ -4,7 +4,7 @@
 
 ### An MCP written in Rust that gives Claude Duet remote access to your machine and access to a powerful set of tools
 
-This MCP was designed to work with Claude Duet. Claude Duet does not have an always-on background daemon that can wake up and control your physical machine on its own. Instead, its cloud infrastructure is separated from your local hardware for security, isolation, and technical reasons. Because of this, Claude Duet requires some kind of bridge and will default to using a Claude Code session, which will use both usage credits and Duet usage. This MCP circumvents this issue, using only Duet's usage and providing Duet a secure bridge to your computer, mainly for pcb work, but has many other tools. This should work with other LLMs, but I have not tested it with anything else and may need some changes to work properly.
+This MCP was designed to work with Claude Duet. Claude Duet does not have an always-on background daemon that can wake up and control your physical machine on its own. Instead, its cloud infrastructure is separated from your local hardware for security, isolation, and technical reasons. Because of this, Claude Duet requires some kind of bridge and will default to using a Claude Code session, which will use both usage credits and Duet usage. This MCP circumvents this issue, using only Duet's usage while providing a secure bridge to your computer, mainly for pcb work. This should work with other LLMs, but I have not tested it with anything else and may need some changes to work properly.
 
 
 ![The Bifrost control panel (bifrost gui)](docs/control-panel.png)
